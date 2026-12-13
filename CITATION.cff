@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use the source dataset, please cite the UCI dataset using the DOI below."
+title: "TurbineOps AI"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+references:
+  - type: dataset
+    title: "Gas Turbine CO and NOx Emission Data Set"
+    authors:
+      - family-names: "Kaya"
+        given-names: "Heysem"
+    year: 2019
+    doi: "10.24432/C5WC95"

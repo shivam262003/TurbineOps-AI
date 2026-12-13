@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+*.db
+*.sqlite3
+mlruns/
+data/raw/*.csv
+data/raw/*.zip
+artifacts/*.joblib
+artifacts/*.json
+.streamlit/
+.DS_Store
